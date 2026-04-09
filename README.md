@@ -1,41 +1,57 @@
-你的敵人總是會穿戴裝備，用各種東西填滿他的裝備欄（除了主副武器與近戰武器）
+# FullyArmed
+[Steam 工作坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3619499820)
 
-是否添加物品取決於玩家對於位置是否穿有裝備
-
-添加的物品稀有度將根據玩家對應位置稀有度調整
-
-添加物品的掉落機率將根據稀有度的提升而降低
-
-不影響自然生成的物品
-
-未掉落的裝備會在戰利品中留白
-
-同時，他的主武器以及近戰武器會填滿各種配件（配件稀有度小於等於 槍械/刀具稀有度 + 2）
-
-同時啟用[ModSetting](https://steamcommunity.com/sharedfiles/filedetails/?id=3595729494)時，可以定制化NPC是否額外添加特定部位的道具
+[English](README.md) | [中文](README.zh.md)
 
 ---
 
-[ModSetting](https://steamcommunity.com/sharedfiles/filedetails/?id=3595729494)中的設定項說明如下:
+Your enemies will always wear equipment and fill their equipment slots with various items (excluding primary, secondary, and melee weapons).
 
-`防彈衣、頭盔、背包` : 為NPC添加防彈衣、頭盔、背包
-`面罩、耳機` : 為NPC添加面罩、耳機
-`圖騰` : 為NPC添加圖騰
-`應用「特殊」詞條裝備` : 具有「特殊」tag的物品將不會加入NPC的裝備欄中, 例如四騎士盔甲、槍械增強模組等
-`MOD 額外槽位` : 不會為默認裝備欄以外的欄位添加物品, 例如使用[Duckov Cash Slot](https://steamcommunity.com/sharedfiles/filedetails/?id=3591582567)額外添加的裝備欄位
-`武器配件` : 為NPC的槍械添加配件
-`近戰寶石` : 為NPC的近戰武器添加寶石
-`裝備品質上限` : NPC身上將不會加入超過品質上限的道具
-`應用其他模組的物品` : NPC身上將不會加入來自其他MOD的道具
+Whether an item is added depends on whether the player has equipment equipped in the corresponding slot.
 
-`角色` : 對特定的NPC進行設定, 在選用`使用預設`時, 將會應用`預設設定`中的設定
-* 部分角色可能不會即時出現, 但會在第一次加載後出現在選擇列表中
+The rarity of added items will be adjusted according to the rarity of the player's item in the corresponding slot.
+
+The drop chance for added items will decrease as rarity increases.
+
+This does not affect naturally spawned items.
+
+Slots for items that do not drop will remain empty in the loot.
+
+At the same time, their primary and melee weapons will be filled with various attachments (attachment rarity is less than or equal to weapon/knife rarity + 2).
+
+
+When [ModSetting](https://steamcommunity.com/sharedfiles/filedetails/?id=3595729494) is enabled, you can customize whether NPCs additionally receive items for specific body parts.
 
 ---
 
-防彈衣、頭盔、背包的掉落率為
+The item descriptions in the [ModSetting](https://steamcommunity.com/sharedfiles/filedetails/?id=3595729494) are as follows:
 
-| 品質 | 機率   |
+`Armor, Helmet & Backpack` : Add body armor, helmets, and backpacks to NPCs
+
+`Face mask& headset` : Add masks and headsets to NPCs
+
+`Totem` : Add totems to NPCs
+
+`Enable "Special" tag weapon` : Items with the "special" tag will not be added to NPCs' equipment slots, for example the Four Horsemen armor, weapon enhancement modules, etc.
+
+`MOD extra slots` : Will not add items to slots outside the default equipment slots, for example slots added by [Duckov Cash Slot](https://steamcommunity.com/sharedfiles/filedetails/?id=3591582567)
+
+`Weapon Accessory` : Add attachments to NPC firearms
+
+`Melee Gem` : Add gems to NPC melee weapons
+
+`Weapon quality limit` : NPCs will not receive items above the quality cap
+
+`Apply items from other mods` : NPCs will not receive items from other mods
+
+`character` : Configure settings for specific NPCs. When `Use default` is selected, the settings from `Use default` will be applied.
+* Some characters may not appear immediately but will show up in the selection list after the first load.
+
+---
+
+The drop rates for body armor, helmets, and backpacks are:
+
+| Quality | Probability |
 | ---- | ------ |
 | 1    | 50%    |
 | 2    | 30%    |
@@ -45,50 +61,50 @@
 | 6    | 0.01%  |
 | 7    | 0.001% |
 
-也可以在`FullyArmed/prop_arm.json`中修改
+These can also be modified in `FullyArmed/prop_arm.json`
 
-面具、耳機的掉落率為
+The drop rates for masks and headphones are:
 
-| 品質 | 機率   |
+| Quality | Probability |
 | ---- | ------ |
 | 1    | 2%    |
 | 2    | 1%    |
-| 3    | 0.8%    |
-| 4    | 0.5%    |
-| 5    | 0.1%     |
-| 6    | 0.01%  |
+| 3    | 0.8%  |
+| 4    | 0.5%  |
+| 5    | 0.1%  |
+| 6    | 0.01% |
 | 7    | 0.001% |
 
-也可以在`FullyArmed/prop_head.json`中修改
+These can also be modified in `FullyArmed/prop_head.json`
 
-圖騰的掉落率為
+The drop rates for totems are:
 
-| 品質 | 機率   |
+| Quality | Probability |
 | ---- | ------ |
 | 1    | 10%    |
-| 2    | 5%    |
-| 3    | 1%    |
-| 4    | 0.5%    |
-| 5    | 0.1%     |
+| 2    | 5%     |
+| 3    | 1%     |
+| 4    | 0.5%   |
+| 5    | 0.1%   |
 | 6    | 0.01%  |
 | 7    | 0.001% |
 
-也可以在`FullyArmed/prop_other.json`中修改
+These can also be modified in `FullyArmed/prop_other.json`
 
-以上檔案會在第一次激活Mod後自動建立
+The above files will be automatically created the first time the mod is activated.
 
 ---
 
-武器配件的掉落率：
+Drop rates for weapon attachments:
 
-品質 ≤ 2：50%
-品質 = 3：20%
-品質 ≥ 4：1%
-同時，根據配件的價格調整掉落率，使其期望值為20塊
+Quality ≤ 2: 50%
+Quality = 3: 20%
+Quality ≥ 4: 1%
+At the same time, adjust the drop rates according to the attachment prices so that their expected value is 20 currency units.
 
-近戰寶石的掉落率：
+Drop rates for melee gems:
 
-和平星：0% （請去找街機）
-品質 ≤ 5：50%
-品質 ≥ 6：1%
-同時，根據寶石的價格調整掉落率，使其期望值為500塊
+Peace Star: 0% (go find it in the arcade)
+Quality ≤ 5: 50%
+Quality ≥ 6: 1%
+At the same time, adjust the drop rates according to the gem prices so that their expected value is 500 currency units.
